@@ -2,7 +2,7 @@
 
 A small tool that helps a sales team keep a CRM clean. It flags overdue follow-ups and possible duplicate leads, gives each lead a priority with a reason, and suggests the next action. It only suggests. It never sends email and never merges, deletes or overwrites a record without a person approving it.
 
-Live demo: add your Streamlit link here
+Live demo: [https://crmassistant-yanisa.streamlit.app/](https://crmassistant-yanisa.streamlit.app/)
 
 ## What it does
 
