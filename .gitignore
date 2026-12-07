@@ -2,4 +2,5 @@
 venv/
 __pycache__/
 .pytest_cache/
-data/activity_log.csv
+data/activity_log.csv.streamlit/secrets.toml
+.streamlit/secrets.toml

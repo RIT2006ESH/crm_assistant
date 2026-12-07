@@ -1,0 +1,11 @@
+timestamp,lead_id,action,details
+2026-12-07T16:46:14,ALL,checks run,5 leads checked
+2026-12-07T16:46:14,L-104/L-105,duplicate flagged,L-104 and L-105 have the same email (aarav@pixelnest.in) and phone (9876543210).
+2026-12-07T16:46:14,L-102,date suggested,2026-12-05: Call the lead and confirm the next step
+2026-12-07T16:46:14,L-103,date suggested,2026-12-11: Send a short check-in and keep the lead warm
+2026-12-07T16:46:14,L-105,date suggested,2026-12-05: Call the lead and confirm the next step
+2026-12-07T16:47:41,ALL,checks run,5 leads checked
+2026-12-07T16:47:41,L-104/L-105,duplicate flagged,L-104 and L-105 have the same email (aarav@pixelnest.in) and phone (9876543210).
+2026-12-07T16:47:41,L-102,date suggested,2026-12-05: Call the lead and confirm the next step
+2026-12-07T16:47:41,L-103,date suggested,2026-12-11: Send a short check-in and keep the lead warm
+2026-12-07T16:47:41,L-105,date suggested,2026-12-07: Send the details they asked for and propose a time to talk
